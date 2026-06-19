@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.mtavarikonteineri {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.fonurifigura {
+    position: absolute;
+    background-color: #fff0ec;
+    border-radius: 50%;
+    z-index: -1;
+}
+.fonurifigura.zeda {
+    width: 600px;
+    height: 600px;
+    top: -150px;
+    right: -150px;
+}
+.fonurifigura.shua {
+    width: 450px;
+    height: 450px;
+    bottom: 300px;
+    left: -250px;
+}
+
+.navigacia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.narinjiskvadrati {
+    background-color: #f25f3a;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.orivebiseqcia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 60px 0;
+    align-items: center;
+}
+
+.marcxenattext {
+    max-width: 460px;
+}
+
+.mtavarisatauri {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.meoresatauri {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.paragrafi {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.marjvenagrafikebi {
+    position: relative;
+    height: 320px;
+}
+
+
+.marjvenasiel {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.siiselementi {
+    display: flex;
+    gap: 25px;
+}
+
+.nomrisbaji {
+    background-color: #f25f3a;
+    color: #ffffff;
+    font-weight: bold;
+    height: 35px;
+    padding: 0 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.otzivebisezona {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.centrirsatauri {
+    margin-bottom: 80px;
+}
+
+.kartochkebisbade {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.otziviskarta {
+    flex: 1;
+    background-color: #fafafa;
+    padding: 40px 20px 30px 20px;
+    border-radius: 6px;
+    position: relative;
+}
+
+.avatarisadziri {
+    width: 60px;
+    height: 60px;
+    background-color: #cccccc;
+    border-radius: 50%;
+    position: absolute;
+    top: -30px;
+    left: 50%;
+}
